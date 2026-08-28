@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Deadline Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <section class="hero">
+            <p class="badge">JavaScript Date Project</p>
+
+            <h1>Deadline Tracker</h1>
+
+            <p>
+                Track your tasks and never miss a deadline.
+            </p>
+        </section>
+
+
+        <section class="form-card">
+
+            <h2>Add New Deadline</h2>
+
+            <form id="deadlineForm">
+
+                <div class="input-group">
+
+                    <label for="taskTitle">
+                        Task Title
+                    </label>
+
+                    <input
+                        type="text"
+                        id="taskTitle"
+                        placeholder="e.g. JavaScript Assignment"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="deadlineDate">
+                        Deadline Date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="deadlineDate"
+                        required
+                    >
+
+                </div>
+
+
+                <button type="submit">
+                    Add Deadline
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <section class="deadline-section">
+
+            <div class="section-heading">
+
+                <h2>My Deadlines</h2>
+
+                <span id="taskCount">
+                    0 Tasks
+                </span>
+
+            </div>
+
+
+            <div id="deadlineList">
+
+                <!-- Deadline cards will be added here -->
+
+            </div>
+
+
+            <p id="emptyMessage">
+                No deadlines added yet.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
